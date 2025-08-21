@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noa Services | Courier & Medical Delivery — Durham Region</title>
+  <meta name="description" content="Noa Services provides 24/7 courier and medical delivery across Durham Region. Fast, reliable, insured. Book online in seconds or call 647-978-6503." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta property="og:title" content="Noa Services | Courier & Medical Delivery" />
+  <meta property="og:description" content="24/7 courier & medical delivery in Durham Region. Book online or call now." />
+  <meta property="og:type" content="website" />
+  <style>
+    /* Restored full styling (content unchanged) */
+    :root{
+      --bg:#0b1220;--panel:#0f172a;--muted:#94a3b8;--text:#e5e7eb;--brand:#f59e0b;--brand-700:#b45309;--ring:0 0 0 3px rgba(245,158,11,.25);--radius:16px;--shadow:0 10px 30px rgba(0,0,0,.45)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth;background:radial-gradient(1200px 600px at 70% -10%, rgba(245,158,11,.12), transparent 60%), var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    .chip{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .7rem;border:1px solid rgba(255,255,255,.08);border-radius:9999px;background:rgba(255,255,255,.04);backdrop-filter: blur(6px)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.9rem 1.2rem;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg, rgba(245,158,11,.95), var(--brand-700));color:#1f2937;font-weight:700;box-shadow:var(--shadow);transition:transform .08s ease, filter .2s}
+    .btn:focus{outline:none;box-shadow:var(--shadow), var(--ring)}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.22)}
+    .btn:hover{filter:saturate(1.05) brightness(1.05)}
+    .grid{display:grid;gap:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+    /* Header */
+    header.nav{position:sticky;top:0;z-index:40;background:rgba(11,18,32,.8);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);transition:box-shadow .3s ease}
+    header.nav.elev{box-shadow:0 10px 28px rgba(0,0,0,.75)}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.4px}
+    .logo-svg{width:42px;height:42px;display:block}
+    .logo-svg rect{stroke:#f59e0b;fill:none}
+    .logo-svg path{stroke:#ffffff}
+
+    /* Nav + dropdowns */
+    section{scroll-margin-top:90px}
+    nav.main-nav{display:flex;gap:8px;position:relative}
+    nav a{padding:.6rem .8rem;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,.06)}
+    nav a.active{background:rgba(245,158,11,.18);border:1px solid rgba(245,158,11,.35)}
+    .menu-item{position:relative}
+    .menu-item > a{display:inline-flex;align-items:center;gap:.4rem}
+    .menu-item .dropdown{position:absolute;top:calc(100% + 10px);left:0;min-width:280px;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg, rgba(16,24,39,.96), rgba(16,24,39,.94));backdrop-filter:blur(8px);box-shadow:0 20px 40px rgba(0,0,0,.5);display:none;z-index:60}
+    .menu-item .dropdown:before{content:"";position:absolute;top:-8px;left:18px;width:14px;height:14px;transform:rotate(45deg);background:inherit;border-left:1px solid rgba(255,255,255,.12);border-top:1px solid rgba(255,255,255,.12)}
+    .menu-item.open .dropdown, .menu-item:focus-within .dropdown, .menu-item:hover .dropdown{display:block}
+    .dropdown h4{margin:.2rem 0 .4rem;font-size:14px;letter-spacing:.3px;color:#fbbf24}
+    .dropdown a{display:flex;justify-content:space-between;align-items:center;padding:.55rem .6rem;border-radius:10px;border:1px solid transparent}
+    .dropdown a .hint{color:#94a3b8;font-size:12px}
+    .dropdown a:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+    .dropdown .group{display:grid;gap:6px}
+
+    /* Hero */
+    .hero{padding:64px 0 40px}
+    .hero .inner{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+    .hero h1{font-size:clamp(28px, 4vw, 44px);line-height:1.1;margin:.5rem 0 1rem}
+    .hero p{color:var(--muted);font-size:clamp(15px, 2vw, 18px)}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 24px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .illus{aspect-ratio:4/3;border-radius:var(--radius);background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAagAAAEACAIAAABMMQwzAAAB/klEQVR4nO3SMQEAIAwEsXJw/82q4wVgY3bRO41ccn06AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAK6r8yq9m8b6l0q0r8wR4l3c7fBv6yT4d7o8tYw3A1n3c1+zv7g7l7xq6f0gq7g7G2nY2r7m8v4m6v6cO9e3v6jJ3i9fG7Q8kKcV4h8z3P3v8+K5g3bJc6m8Qe2w5Z7v3i5n1o8j4o1rQ+q7vIxbW2u7o0m9x7rZ2t8M0s8k1aV4p9P4n8J5o6aZs9Gv1t5q0H9Hn6t1H4Q5Y6+o6Y9w0r9j8u9R9o9wSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwGq3w3G2vQ3YAAAAASUVORK5CYII='), radial-gradient(400px 280px at 25% 25%, rgba(245,158,11,.18), transparent 60%), linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); background-size:cover, auto, auto; background-repeat:no-repeat, no-repeat, no-repeat; background-position:center, 25% 25%, center;border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden}
+    .illus:before{content:"";position:absolute;inset:auto -30% -30% -30%;height:55%;background:radial-gradient(600px 220px at 50% 0%, rgba(245,158,11,.28), transparent 70%)}
+    .illus .van{position:absolute;inset:auto 8% 8% auto;width:68%;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.02));padding:18px;backdrop-filter:blur(4px)}
+    .illus .van .row{display:flex;align-items:center;justify-content:space-between}
+
+    .section{padding:56px 0;border-top:1px solid rgba(255,255,255,.08)}
+    .muted{color:var(--muted)}
+
+    /* Forms */
+    form{display:grid;gap:14px}
+    label{font-weight:600;display:block;margin-bottom:4px}
+    input,select,textarea{width:100%;padding:12px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:#0f172a;color:var(--text)}
+    input::placeholder,textarea::placeholder{color:#9aa3b2}
+    select{background:#0f172a;color:var(--text);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px}
+    option{color:#e5e7eb;background:#0f172a}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+
+    /* FAQ */
+    .faq-item{border-bottom:1px solid rgba(255,255,255,.08);padding:14px 0}
+    .faq-item h3{cursor:pointer;margin:0;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+    .faq-item p{margin:8px 0 0;display:none;color:var(--muted)}
+    .faq-item.open p{display:block}
+
+    /* Footer */
+    .footer{padding:36px 0;border-top:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01))}
+    .footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+    .fine{font-size:13px;color:#9aa3b2}
+
+    /* Mobile tweaks (no content changes) */
+    @media (max-width: 990px){
+      .hero .inner{grid-template-columns:1fr}
+      .two,.three{grid-template-columns:1fr}
+      .footer .cols{grid-template-columns:1fr}
+      header .wrap{flex-wrap:wrap; row-gap:10px}
+      nav.main-nav{flex-direction:column;align-items:stretch;gap:6px}
+      nav.main-nav a{display:block;width:100%;padding:12px 10px}
+      .menu-item .dropdown{position:static;inset:auto;min-width:unset;padding:10px;border-radius:12px;display:none}
+      .menu-item:focus-within .dropdown{display:block}
+    }
+    @media (max-width: 600px){
+      .hero{padding:40px 0 20px}
+      .hero h1{font-size:24px}
+      .container{padding:0 16px}
+      .cta{flex-direction:column;align-items:stretch}
+    }
+  
+    /* Accessibility focus (no visual change except focus ring) */
+    :focus-visible{outline:2px solid rgba(245,158,11,.7);outline-offset:2px}
+    input:focus-visible,select:focus-visible,textarea:focus-visible{box-shadow:var(--ring);outline:none}
+  </style>
+  <!-- Icons & sharing (non-visual) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="20" y="20" width="60" height="60" rx="6" ry="6" transform="rotate(45 50 50)" stroke="%23f59e0b" stroke-width="6" fill="none"/><path d="M30 72 V28 L70 72 V28" stroke="%23ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>' />
+  <link rel="apple-touch-icon" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180"><rect x="36" y="36" width="108" height="108" rx="10" ry="10" transform="rotate(45 90 90)" stroke="%23f59e0b" stroke-width="10" fill="%230f172a"/><path d="M54 126 V54 L126 126 V54" stroke="%23ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>' />
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Noa Services — Courier & Medical Delivery" />
+  <link rel="canonical" href="https://noaservicesdurham.com/" />
+
+  <!-- LocalBusiness Schema (non-visual) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Noa Services",
+    "telephone": "+1-647-978-6503",
+    "areaServed": ["Ajax","Pickering","Whitby","Oshawa","Clarington","Scarborough"],
+    "url": "https://noaservicesdurham.com/",
+    "image": "og-image.png"
+  }
+  </script>
+  <script>
+    /* Analytics stubs (safe no-ops until you add your GA ID) */
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX'); // Replace with your GA ID when ready
+
+    // Track basic interactions if analytics is present
+    document.querySelectorAll('a[href^="tel:"]').forEach(a=>{
+      a.addEventListener('click', ()=>{ try{ gtag('event','click_call',{event_category:'engagement',event_label:a.getAttribute('href')}); }catch(_){} });
+    });
+    document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{
+      a.addEventListener('click', ()=>{ try{ gtag('event','click_email',{event_category:'engagement',event_label:a.getAttribute('href')}); }catch(_){} });
+    });
+
+    // Form submit -> open prefilled email (no visual change)
+    const bookingForm = document.querySelector('#book form');
+    if(bookingForm){
+      bookingForm.addEventListener('submit', (e)=>{ if (bookingForm.action && bookingForm.action.includes('formspree.io')) { return; } 
+        e.preventDefault();
+        const rows = [];
+        bookingForm.querySelectorAll('label').forEach(lbl=>{
+          const field = lbl.querySelector('input, select, textarea');
+          if(!field) return;
+          const key = (lbl.childNodes[0].textContent || '').trim();
+          const val = (field.value || '').trim();
+          rows.push(key + ': ' + val);
+        });
+        const subject = encodeURIComponent('Booking Request — Noa Services');
+        const body = encodeURIComponent(rows.join('
+'));
+        const mail = 'mailto:noaservicesdurham@gmail.com?subject='+subject+'&body='+body;
+        window.location.href = mail;
+        try{ gtag('event','submit_booking_mailto'); }catch(_){}
+      });
+    }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="nav">
+    <div class="container wrap">
+      <div class="brand">
+        <svg class="logo-svg" viewBox="0 0 100 100" aria-label="Noa Services Logo" role="img">
+          <rect x="20" y="20" width="60" height="60" rx="6" ry="6" transform="rotate(45 50 50)" stroke-width="6"/>
+          <path d="M30 72 V28 L70 72 V28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <a href="#home" aria-label="Noa Services Home">Noa Services</a>
+      </div>
+      <nav aria-label="Primary" class="main-nav">
+        <div class="menu-item">
+          <a href="#services" aria-expanded="false">Services</a>
+          <div class="dropdown card" role="menu" aria-label="Services menu">
+            <h4>Popular services</h4>
+            <div class="group">
+              <a href="#services" role="menuitem">Medical Delivery <span class="hint">specimens, pharma, supplies</span></a>
+              <a href="#services" role="menuitem">Courier <span class="hint">documents, small parcels</span></a>
+              <a href="#book" role="menuitem">Schedule a pickup <span class="hint">book in seconds</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <a href="#how" aria-expanded="false">How it works</a>
+          <div class="dropdown card" role="menu" aria-label="How it works menu">
+            <h4>Overview</h4>
+            <div class="group">
+              <a href="#how" role="menuitem">1) Request <span class="hint">send pickup & drop‑off</span></a>
+              <a href="#how" role="menuitem">2) Confirm <span class="hint">price & ETA</span></a>
+              <a href="#how" role="menuitem">3) Deliver <span class="hint">live updates</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <a href="#book" aria-expanded="false">Book</a>
+          <div class="dropdown card" role="menu" aria-label="Book menu">
+            <h4>Start a booking</h4>
+            <div class="group">
+              <a href="#book" role="menuitem">Book online <span class="hint">form below</span></a>
+              <a href="tel:+16479786503" role="menuitem">Call now <span class="hint">647‑978‑6503</span></a>
+              <a href="mailto:noaservicesdurham@gmail.com" role="menuitem">Email us <span class="hint">we reply fast</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <a href="#contact" aria-expanded="false">Contact</a>
+          <div class="dropdown card" role="menu" aria-label="Contact menu">
+            <h4>Get in touch</h4>
+            <div class="group">
+              <a href="mailto:noaservicesdurham@gmail.com" role="menuitem">Email us <span class="hint">noaservicesdurham@gmail.com</span></a>
+              <a href="tel:+16479786503" role="menuitem">Phone <span class="hint">647‑978‑6503</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container inner">
+      <div>
+        <div class="badges">
+          <div class="chip">🚐 Same‑day & Rush</div>
+          <div class="chip">🕒 24/7 On‑Call</div>
+          <div class="chip">🛡️ Insured & Reliable</div>
+        </div>
+        <h1>Courier & <span class="tag" style="color:#fbbf24;font-weight:800">Medical Delivery</span> across Durham Region</h1>
+        <p>Fast, careful, and confidential deliveries for clinics, labs, pharmacies, and local businesses. Based in Durham, serving Ajax, Pickering, Whitby, Oshawa, Clarington, and Scarborough.</p>
+        <div class="cta" style="margin-top:14px">
+          <a class="btn" href="tel:+16479786503">📞 Call 647‑978‑6503</a>
+          <a class="btn secondary" href="#book">📝 Book a delivery</a>
+        </div>
+      </div>
+      <div class="illus card" aria-hidden="true">
+        <div class="van">
+          <div class="row"><strong>Noa Express</strong><span class="chip">ETA 45 min</span></div>
+          <div class="row" style="margin-top:8px"><span class="muted">Temp‑controlled ✔</span><span class="muted">Chain of custody ✔</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>Services</h2>
+      <p class="muted">Focused, professional delivery for healthcare and business logistics.</p>
+      <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+        <article class="item card" style="padding:18px">
+          <h3>Medical Delivery</h3>
+          <p>Specimens, pharmaceuticals, lab runs, medical supplies, and inter‑clinic transfers. We follow chain‑of‑custody procedures and prioritize temperature‑sensitive items.</p>
+        </article>
+        <article class="item card" style="padding:18px">
+          <h3>Courier</h3>
+          <p>Small parcels, documents, parts, and B2B deliveries for local shops and offices. Options for same‑day, rush, and scheduled routes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section">
+    <div class="container">
+      <h2>How it works</h2>
+      <div class="grid steps" style="grid-template-columns:repeat(3,1fr)">
+        <div class="step card" style="padding:16px;border:1px dashed rgba(255,255,255,.14)">
+          <div>
+            <strong>Request</strong>
+            <p class="muted">Send pickup & drop‑off, item details, and timing.</p>
+          </div>
+        </div>
+        <div class="step card" style="padding:16px;border:1px dashed rgba(255,255,255,.14)">
+          <div>
+            <strong>Confirm</strong>
+            <p class="muted">We confirm price & ETA and assign a driver.</p>
+          </div>
+        </div>
+        <div class="step card" style="padding:16px;border:1px dashed rgba(255,255,255,.14)">
+          <div>
+            <strong>Deliver</strong>
+            <p class="muted">Live updates and proof of delivery upon completion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="section">
+    <div class="container">
+      <h2>Why Choose Us</h2>
+      <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+        <article class="card" style="padding:18px">
+          <h3>24/7 On‑Call</h3>
+          <p class="muted">Available day or night for urgent medical and courier runs.</p>
+        </article>
+        <article class="card" style="padding:18px">
+          <h3>Medical‑ready Handling</h3>
+          <p class="muted">Chain‑of‑custody procedures and care for temperature‑sensitive items.</p>
+        </article>
+        <article class="card" style="padding:18px">
+          <h3>Fast & Reliable</h3>
+          <p class="muted">Clear ETAs, careful transport, and on‑time delivery across Durham Region.</p>
+        </article>
+        <article class="card" style="padding:18px">
+          <h3>Proof of Delivery</h3>
+          <p class="muted">Updates throughout the trip and confirmation once delivered.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="book" class="section">
+    <div class="container">
+      <h2>Book a Delivery</h2>
+      <p class="muted">Use the form below. For urgent/rush, please <a href="tel:+16479786503">call 647‑978‑6503</a>.</p>
+      <form action="https://formspree.io/f/xldlezre" method="POST" target="_blank" accept-charset="UTF-8" class="card" style="padding:18px"><input type="hidden" name="_subject" value="Booking Request — Noa Services" />
+        <input type="hidden" name="_next" value="https://formspree.io/thanks" />
+        <input type="hidden" name="_language" value="en" />
+        <div class="two">
+          <div>
+            <label>Full name<input name="name" type="text" required /></label>
+          </div>
+          <div>
+            <label>Phone<input name="phone" type="tel" required /></label>
+          </div>
+        </div>
+        <div class="two">
+          <div>
+            <label>Email<input name="email" type="email" required /></label>
+          </div>
+          <div>
+            <label>Service<select name="service" required><option disabled selected>Select service</option><option>Medical Delivery</option><option>Courier</option></select></label>
+          </div>
+        </div>
+        <div class="two">
+          <div>
+            <label>Pickup address<input name="pickup" type="text" required /></label>
+          </div>
+          <div>
+            <label>Drop‑off address<input name="dropoff" type="text" required /></label>
+          </div>
+        </div>
+        <div class="three">
+          <div>
+            <label>Date<input name="date" type="date" required /></label>
+          </div>
+          <div>
+            <label>Time<input name="time" type="time" required /></label>
+          </div>
+          <div>
+            <label>Urgency<select name="urgency" required><option disabled selected>Select</option><option>Standard (same day)</option><option>Rush (2–4 hrs)</option><option>Direct Drive (ASAP)</option></select></label>
+          </div>
+        </div>
+        <div>
+          <label>Package / instructions<textarea name="instructions" rows="4" placeholder="e.g., lab specimen (refrigerated), deliver by 3pm"></textarea></label>
+        </div>
+        <button type="submit" class="btn">Submit request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container card" style="padding:18px">
+      <h2>Contact</h2>
+      <p class="muted">Have questions or need a custom route? Call or email anytime.</p>
+      <div class="cta" style="margin-top:8px">
+        <a class="btn" href="tel:+16479786503">📞 Call Now</a>
+        <a class="btn secondary" href="mailto:noaservicesdurham@gmail.com">✉️ Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item"><h3>What areas do you serve? <span>+</span></h3><p>We deliver across Durham Region, including Ajax, Pickering, Whitby, Oshawa, Clarington, and Scarborough.</p></div>
+      <div class="faq-item"><h3>Are you available 24/7? <span>+</span></h3><p>Yes, we are on call 24/7 for urgent medical and courier deliveries.</p></div>
+      <div class="faq-item"><h3>Do you handle medical specimens? <span>+</span></h3><p>Yes, we follow chain‑of‑custody procedures and temperature‑control requirements for specimens and pharmaceuticals.</p></div>
+      <div class="faq-item"><h3>How do I book a delivery? <span>+</span></h3><p>You can book online through our form, call us directly, or email us — whichever is most convenient.</p></div>
+    </div>
+  </section>
+
+  <!-- Thank You (shown after successful Formspree submit) -->
+  <section id="thanks" class="section">
+    <div class="container card" style="padding:22px; text-align:center">
+      <div class="chip" style="margin:0 auto 10px">✅ Booking sent</div>
+      <h2>Thank you! We’ve received your booking.</h2>
+      <p class="muted">We’ll reach out shortly to confirm <strong>price</strong> & <strong>ETA</strong>. If it’s urgent, call <a href="tel:+16479786503">647‑978‑6503</a> anytime or email <a href="mailto:noaservicesdurham@gmail.com">noaservicesdurham@gmail.com</a>.</p>
+
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0">
+        <div class="card" style="padding:12px">
+          <strong>1) Review</strong>
+          <p class="muted" style="margin:6px 0 0">We verify pickup, drop‑off, and any special handling.</p>
+        </div>
+        <div class="card" style="padding:12px">
+          <strong>2) Confirm</strong>
+          <p class="muted" style="margin:6px 0 0">You’ll get a phone call or email with price & ETA.</p>
+        </div>
+        <div class="card" style="padding:12px">
+          <strong>3) Deliver</strong>
+          <p class="muted" style="margin:6px 0 0">Driver is dispatched; you’ll receive updates & proof of delivery.</p>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:10px; justify-content:center">
+        <a class="btn" href="#home">⬅ Back to Home</a>
+        <a class="btn secondary" href="#book">Book another delivery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy Policy (non-intrusive) -->
+  <section id="privacy" class="section">
+    <div class="container card" style="padding:18px">
+      <h2>Privacy Policy</h2>
+      <p class="muted">We only use the information you submit to coordinate pickups and deliveries. We do not sell your data. For questions, email <a href="mailto:noaservicesdurham@gmail.com">noaservicesdurham@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <div class="brand">
+            <svg class="logo-svg" viewBox="0 0 100 100" aria-label="Noa Services Logo" role="img">
+              <rect x="20" y="20" width="60" height="60" rx="6" ry="6" transform="rotate(45 50 50)" stroke-width="6"/>
+              <path d="M30 72 V28 L70 72 V28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <strong>Noa Services</strong>
+          </div>
+          <p class="fine" style="margin-top:8px">Courier & medical delivery across Durham Region. © <span id="year"></span> Noa Services. All rights reserved.</p>
+        </div>
+        <div>
+          <strong>Quick links</strong>
+          <ul class="fine" style="list-style:none;padding:0;margin-top:8px;display:grid;gap:6px">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#book">Book</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Get in touch</strong>
+          <ul class="fine" style="list-style:none;padding:0;margin-top:8px;display:grid;gap:6px">
+            <li><a href="tel:+16479786503">647‑978‑6503</a></li>
+            <li><a href="mailto:noaservicesdurham@gmail.com">noaservicesdurham@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    const y = document.getElementById('year'); if(y) y.textContent = new Date().getFullYear();
+    // Header elevation (no visual change to layout)
+    const header = document.querySelector('header.nav');
+    const onScroll = () => header && header.classList.toggle('elev', window.scrollY > 8);
+    onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+    // Smooth scroll for all in-page links
+    const links = [...document.querySelectorAll('a[href^="#"]')];
+    const targets = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    links.forEach(a => a.addEventListener('click', e => {
+      const el = document.querySelector(a.getAttribute('href'));
+      if (!el) return; e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'});
+    }));
+
+    // Active link highlight while scrolling
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          const id = '#' + entry.target.id;
+          document.querySelectorAll('nav.main-nav a').forEach(l => l.classList.toggle('active', l.getAttribute('href') === id));
+        }
+      })
+    }, {rootMargin:'-30% 0px -60% 0px', threshold:0.01});
+    targets.forEach(t => t && io.observe(t));
+
+    // Dropdown accessibility (unchanged functionality)
+    const items = [...document.querySelectorAll('.menu-item')];
+    items.forEach(item => {
+      const trigger = item.querySelector(':scope > a');
+      const open = (v)=>{ item.classList.toggle('open', v); if(trigger) trigger.setAttribute('aria-expanded', String(v)); };
+      item.addEventListener('mouseenter', ()=>open(true));
+      item.addEventListener('mouseleave', ()=>open(false));
+      if(trigger){ trigger.addEventListener('focus', ()=>open(true)); }
+      item.querySelectorAll('a').forEach(link => link.addEventListener('click', ()=>open(false)));
+      item.querySelectorAll('a').forEach(link => link.addEventListener('blur', ()=>{ setTimeout(()=>{ if(!item.contains(document.activeElement)) open(false); }, 0); }));
+    });
+
+    // FAQ toggle
+    document.querySelectorAll('.faq-item h3').forEach(h => {
+      h.addEventListener('click', () => { h.parentElement.classList.toggle('open'); });
+    });
+    // Set Formspree redirect to this page’s thank-you section (no visual change)
+  (function(){
+    var form = document.querySelector('#book form');
+    if(!form) return;
+    var next = form.querySelector('input[name="_next"]');
+    if(!next) return;
+    var base = (location.origin + location.pathname).replace(/#.*$/, '');
+    next.value = base + '#thanks';
+  })();
+  </script>
+
+</body>
+</html>
